@@ -33,7 +33,7 @@ To run the dashboard locally:
 1. Ensure all root dependencies are installed (`pip install -r requirements.txt`).
 2. Run from the project root:
    ```bash
-   streamlit run output/app.py
+   streamlit run app.py
    ```
 
 ## Key Workflows
